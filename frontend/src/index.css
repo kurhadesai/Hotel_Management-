@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+  :focus-visible {
+    outline: 2px solid #c9a227;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-gold-600 tracking-[0.25em] uppercase text-xs font-semibold;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-forest-700 text-ivory px-6 py-3
+           text-sm font-semibold tracking-wide uppercase hover:bg-forest-600 transition-colors
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-forest-700 text-forest-700
+           px-6 py-3 text-sm font-semibold tracking-wide uppercase hover:bg-forest-700 hover:text-ivory
+           transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 bg-gold-500 text-forest-900 px-6 py-3
+           text-sm font-semibold tracking-wide uppercase hover:bg-gold-400 transition-colors
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .section-label {
+    @apply eyebrow mb-3 block;
+  }
+
+  .field-label {
+    @apply block text-sm font-semibold text-forest-800 mb-1;
+  }
+
+  .field-input {
+    @apply w-full border border-forest-200 bg-white px-4 py-2.5 text-sm text-charcoal
+           focus:border-gold-500 focus:ring-1 focus:ring-gold-500 outline-none transition-colors;
+  }
+
+  .admin-card {
+    @apply bg-white border border-forest-100 shadow-sm;
+  }
+}

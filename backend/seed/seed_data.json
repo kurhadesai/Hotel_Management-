@@ -1,0 +1,157 @@
+{
+  "sliders": [
+    {
+      "heading": "Sona Hotel",
+      "image": "/uploads/Blood_Raven_AlZ2WQJ.jpg",
+      "description": "Sona a great Hotel"
+    }
+  ],
+  "homeAbout": [
+    {
+      "heading": "Battlegrounds Mobile India",
+      "image1": "/uploads/ChatGPT_Image_Dec_27_2025_03_44_20_PM.png",
+      "image2": "/uploads/ChatGPT_Image_Dec_27_2025_01_14_51_PM.png",
+      "description": "Battlegrounds Mobile India"
+    }
+  ],
+  "services": [
+    {
+      "heading": "Travel Plan",
+      "image": "/uploads/AB_Logo_1_VUzW7lU.png",
+      "details": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna."
+    },
+    {
+      "heading": "Bar & Drink",
+      "image": "/uploads/servics3_a5kOA5N.png",
+      "details": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna."
+    },
+    {
+      "heading": "Free Wifi.",
+      "image": "/uploads/AB_Logo.png",
+      "details": "expert web development"
+    }
+  ],
+  "rooms": [
+    {
+      "image": "/uploads/5letx_512.webp",
+      "heading": "Double Room",
+      "price": "2000",
+      "size": "30 Ft",
+      "capacity": "2",
+      "bed": "King Beds",
+      "services": "Wifi, Television, Bathroom,..."
+    },
+    {
+      "image": "/uploads/room4_nlYaKgh.avif",
+      "heading": "Premium King Room",
+      "price": "3000",
+      "size": "50 Ft",
+      "capacity": "4",
+      "bed": "King Beds",
+      "services": "Wifi, Television, Bathroom,..."
+    },
+    {
+      "image": "/uploads/room1_2PCZie6.avif",
+      "heading": "Premium King Room",
+      "price": "5000",
+      "size": "70FT",
+      "capacity": "10",
+      "bed": "King Beds",
+      "services": "Wifi, Television, Bathroom,..."
+    }
+  ],
+  "testimonials": [
+    {
+      "heading": "Battlegrounds Mobile India",
+      "details": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna."
+    },
+    {
+      "heading": "Sona Hotel",
+      "details": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna."
+    }
+  ],
+  "blogEvents": [
+    {
+      "image": "/uploads/6126a1a046d3c4bede4516d608e62c73.jpg",
+      "title": "Camping",
+      "heading": "Copper Canyon",
+      "date": "2026-01-01"
+    },
+    {
+      "image": "/uploads/img.jpg",
+      "title": "Event",
+      "heading": "Choosing A Static Caravan",
+      "date": "2026-01-01"
+    },
+    {
+      "image": "/uploads/images.jpeg",
+      "title": "Forest",
+      "heading": "wildlife",
+      "date": "2026-01-01"
+    }
+  ],
+  "aboutUs": [
+    {
+      "heading": "Battlegrounds Mobile India (PUBG)",
+      "details": "A developer is someone who creates software applications, websites, or systems through coding. If you\u2019ve worked with clients or on team projects, add testimonials or case studies to showcase your ability to collaborate and deliver solutions. This can be particularly useful for freelancers or those seeking new job opportunities.If you\u2019ve worked with clients or on team projects, add testimonials or case studies to showcase your ability to collaborate and deliver solutions. This can be particularly useful for freelancers or those seeking new job opportunities.If you\u2019ve worked with clients or on team projects, add testimonials or case studies to showcase your ability to collaborate and deliver solutions. This can be particularly useful for freelancers or those seeking new job opportunities.If you\u2019ve worked with clients or on team projects, add testimonials or case studies to showcase your ability to collaborate and deliver solutions. This can be particularly useful for freelancers or those"
+    }
+  ],
+  "aboutServices": [
+    {
+      "heading": "Travel Plan"
+    },
+    {
+      "heading": "Catering Service"
+    },
+    {
+      "heading": "Bar & Drink"
+    },
+    {
+      "heading": "Free Wifi."
+    },
+    {
+      "heading": "Battlegrounds Mobile India (PUBG)"
+    }
+  ],
+  "restaurants": [
+    {
+      "heading": "Restaurants Services",
+      "image": "/uploads/ChatGPT_Image_Dec_27_2025_03_46_08_PM.png"
+    },
+    {
+      "heading": "Event & Party",
+      "image": "/uploads/ChatGPT_Image_Dec_27_2025_08_26_35_AM.png"
+    }
+  ],
+  "videos": [
+    {
+      "image": "/uploads/Blood_Raven_28O5obc.jpg",
+      "title": "Blood Revan",
+      "details": "It S Hurricane Season But We Are Visiting Hilton Head Island",
+      "link": "https://www.youtube.com/watch?v=OR0BH6MVvMc"
+    }
+  ],
+  "gallery": [
+    {
+      "heading": "Room Luxury",
+      "image": "/uploads/6126a1a046d3c4bede4516d608e62c73_9S70IMl.jpg"
+    },
+    {
+      "heading": "Room Luxury",
+      "image": "/uploads/ChatGPT_Image_Dec_27_2025_08_20_34_AM.png"
+    }
+  ],
+  "info": [
+    {
+      "details": "Akshay Bodkhe",
+      "address": "saratewadgoan,beed",
+      "mobile": "123456789",
+      "email": "akshay@gmail.com"
+    }
+  ],
+  "map": [
+    {
+      "link": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d482747.7264210378!2d74.42009829375922!3d19.043211407361817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdcb1965d8257cf%3A0x9f1b31d2b868acf1!2sNagar%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1767277797426!5m2!1sen!2sin"
+    }
+  ]
+}
